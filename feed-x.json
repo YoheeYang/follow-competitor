@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-02T02:00:00.645Z",
+  "generatedAt": "2026-12-03T06:56:50.979Z",
   "x": [],
   "stats": {
     "xAccounts": 0,
     "totalTweets": 0
   },
   "errors": [
-    "X API: User lookup failed: X API HTTP 402: {\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}"
+    "X API: User lookup failed: X API HTTP 402: {\"billing_url\":\"https://console.x.com\",\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}"
   ]
 }
